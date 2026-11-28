@@ -1,13 +1,13 @@
 [
   {
-    "datetime": 1795887261,
+    "datetime": 1795877196,
     "files": [
       {
         "filename": "PenguinOS-celerity-20261128-gms-miatoll.zip",
         "os_sdk_level": 37,
         "ota_property_files": "metadata:69:378,metadata.pb:515:292",
-        "sha256": "949dbffd9920a794e725775bba854b2d6b6f4aa45eca164c16f23022bfa3c522",
-        "size": 2839114397,
+        "sha256": "a70a77f6b69c8505adbbbcb3e7fdd3995c190b57a9b7390fd494800303ebf467",
+        "size": 2841242458,
         "url": "https://huggingface.co/Shivamingale3/penguinos-miatoll/resolve/main/miatoll/PenguinOS-celerity-20261128-gms-miatoll.zip"
       }
     ],

@@ -1,0 +1,17 @@
+[
+  {
+    "datetime": 1795847180,
+    "files": [
+      {
+        "filename": "PenguinOS-celerity-20261128-gms-miatoll.zip",
+        "os_sdk_level": 37,
+        "ota_property_files": "metadata:69:378,metadata.pb:515:292",
+        "sha256": "6628cfa99793efd88a61b0d7a14ac8e215fa7748214b0eac1003121c16515d47",
+        "size": 2840085120,
+        "url": "https://sourceforge.net/projects/shivam-ingale-miatoll/files/miatoll/PenguinOS-celerity-20261128-gms-miatoll.zip/download"
+      }
+    ],
+    "type": "unofficial",
+    "version": "celerity"
+  }
+]

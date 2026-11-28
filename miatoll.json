@@ -8,7 +8,7 @@
         "ota_property_files": "metadata:69:378,metadata.pb:515:292",
         "sha256": "99e2ede09f1650a9a4c37c88f130aedbe808548f4c4a7756241dea689a2e7099",
         "size": 2841483037,
-        "url": "https://sourceforge.net/projects/shivam-ingale-miatoll/files/miatoll/PenguinOS-celerity-20261128-gms-miatoll.zip/download"
+        "url": "https://s3.shivamingale.com/penguin/miatoll/PenguinOS-celerity-20261128-gms-miatoll.zip"
       }
     ],
     "type": "unofficial",

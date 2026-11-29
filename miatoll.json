@@ -1,14 +1,14 @@
 [
   {
-    "datetime": 1795877196,
+    "datetime": 1795921981,
     "files": [
       {
-        "filename": "PenguinOS-celerity-20261128-gms-miatoll.zip",
+        "filename": "PenguinOS-celerity-20261129-gms-miatoll.zip",
         "os_sdk_level": 37,
         "ota_property_files": "metadata:69:378,metadata.pb:515:292",
-        "sha256": "a70a77f6b69c8505adbbbcb3e7fdd3995c190b57a9b7390fd494800303ebf467",
-        "size": 2841242458,
-        "url": "https://huggingface.co/Shivamingale3/penguinos-miatoll/resolve/main/miatoll/PenguinOS-celerity-20261128-gms-miatoll.zip"
+        "sha256": "c013d47bb27fc2ee7c6b22858e5aefd6755f20e6587b07385666d37642c893d1",
+        "size": 2839394858,
+        "url": "https://huggingface.co/Shivamingale3/penguinos-miatoll/resolve/main/miatoll/PenguinOS-celerity-20261129-gms-miatoll.zip"
       }
     ],
     "type": "unofficial",
